@@ -1,0 +1,852 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luna Beauty</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="main-header">
+
+    <div class="logo">
+        <span>Luna</span> Beauty
+    </div>
+    <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو">
+    ☰
+</button>
+
+   <nav class="navbar" id="navbar">
+    <a href="#home">خانه</a>
+    <a href="#products">محصولات</a>
+    <a href="#about">درباره ما</a>
+    <a href="#contact">تماس با ما</a>
+</nav>
+
+    <div class="header-actions">
+        <button class="cart-button" id="cartButton">
+            سبد خرید
+            <span id="cartCount">0</span>
+        </button>
+    </div>
+
+</header>
+
+<main>
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="hero-small-title">
+                زیبایی، انتخاب توست
+            </p>
+
+            <h1>
+                درخشش طبیعی با
+                <span>لونا بیوتی</span>
+            </h1>
+
+            <p class="hero-description">
+                مجموعه‌ای منتخب از محصولات آرایشی و مراقبت پوست
+                برای زیبایی و درخشش طبیعی شما
+            </p>
+
+            <button id="welcomeButton" class="hero-button">
+                مشاهده محصولات
+            </button>
+
+        </div>
+
+    </section>
+    <section class="products-section" id="products">
+
+    <div class="section-heading">
+        <p>انتخاب‌های خاص لونا</p>
+        <h2>محصولات ویژه</h2>
+    </div>
+    <div class="products-toolbar">
+
+    <div class="search-box">
+        <input
+            type="search"
+            id="productSearch"
+            placeholder="جست‌وجوی محصول..."
+            aria-label="جست‌وجوی محصولات"
+        >
+    </div>
+
+    <div class="filter-buttons">
+
+        <button
+            type="button"
+            class="filter-button active"
+            data-filter="all"
+        >
+            همه
+        </button>
+
+        <button
+            type="button"
+            class="filter-button"
+            data-filter="lip"
+        >
+            آرایش لب
+        </button>
+
+        <button
+            type="button"
+            class="filter-button"
+            data-filter="eye"
+        >
+            آرایش چشم
+        </button>
+
+        <button
+            type="button"
+            class="filter-button"
+            data-filter="skin"
+        >
+            مراقبت پوست
+        </button>
+
+    </div>
+
+</div>
+
+    <div class="products-grid">
+
+        <article
+    class="product-card"
+    data-category="lip"
+    data-title="رژ لب مات مخملی"
+>
+            <div class="product-image">
+                <img src="images/lipstick.jpg" alt="رژ لب مات">
+            </div>
+
+            <div class="product-info">
+                <span class="product-category">آرایش لب</span>
+                <h3>رژ لب مات مخملی</h3>
+                <p>بافت نرم، ماندگاری بالا و رنگی جذاب</p>
+                <strong>۳۸۰٬۰۰۰ تومان</strong>
+
+               <button
+    class="add-to-cart"
+    data-name="رژ لب مات مخملی"
+    data-price="380000"
+>
+    افزودن به سبد خرید
+</button>
+            </div>
+        </article>
+
+       <article
+    class="product-card"
+    data-category="eye"
+    data-title="پالت سایه چشم"
+>
+            <div class="product-image">
+                <img src="images/palette.jpg" alt="پالت سایه چشم">
+            </div>
+
+            <div class="product-info">
+                <span class="product-category">آرایش چشم</span>
+                <h3>پالت سایه چشم</h3>
+                <p>رنگ‌های کاربردی با جلوه مات و براق</p>
+                <strong>۷۲۰٬۰۰۰ تومان</strong>
+
+                <button
+    class="add-to-cart"
+    data-name="پالت سایه چشم"
+    data-price="720000"
+>
+    افزودن به سبد خرید
+</button>
+            </div>
+        </article>
+
+        <article
+    class="product-card"
+    data-category="skin"
+    data-title="سرم روشن‌کننده پوست"
+>
+            <div class="product-image">
+                <img src="images/serum.jpg" alt="سرم روشن‌کننده">
+            </div>
+
+            <div class="product-info">
+                <span class="product-category">مراقبت پوست</span>
+                <h3>سرم روشن‌کننده پوست</h3>
+                <p>آبرسان و کمک‌کننده به شفافیت پوست</p>
+                <strong>۵۹۰٬۰۰۰ تومان</strong>
+
+                <button
+    class="add-to-cart"
+    data-name="سرم روشن‌کننده پوست"
+    data-price="590000"
+>
+    افزودن به سبد خرید
+</button>
+            </div>
+        </article>
+
+        <article
+    class="product-card"
+    data-category="skin"
+    data-title="کرم آبرسان روزانه"
+>
+            <div class="product-image">
+                <img src="images/cream.jpg" alt="کرم آبرسان">
+            </div>
+
+            <div class="product-info">
+                <span class="product-category">مراقبت پوست</span>
+                <h3>کرم آبرسان روزانه</h3>
+                <p>بافت سبک و مناسب استفاده روزانه</p>
+                <strong>۴۵۰٬۰۰۰ تومان</strong>
+
+                <button
+    class="add-to-cart"
+    data-name="کرم آبرسان روزانه"
+    data-price="450000"
+>
+    افزودن به سبد خرید
+</button>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+<section class="features-section" id="about">
+
+    <div class="section-heading">
+        <p>خریدی مطمئن و لذت‌بخش</p>
+        <h2>چرا لونا بیوتی؟</h2>
+    </div>
+
+    <div class="features-grid">
+
+        <div class="feature-card">
+            <div class="feature-icon">✓</div>
+            <h3>ضمانت اصالت</h3>
+            <p>
+                تمام محصولات با تضمین کیفیت و اصالت ارائه می‌شوند.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🚚</div>
+            <h3>ارسال سریع</h3>
+            <p>
+                سفارش‌ها در سریع‌ترین زمان آماده و ارسال می‌شوند.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3>خرید امن</h3>
+            <p>
+                اطلاعات شما در تمام مراحل خرید محافظت می‌شود.
+            </p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">♥</div>
+            <h3>پشتیبانی مشتریان</h3>
+            <p>
+                تیم پشتیبانی برای پاسخ‌گویی به سوالات شما آماده است.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+<section class="contact-section" id="contact">
+
+    <div class="section-heading">
+        <p>همیشه کنار شما هستیم</p>
+        <h2>تماس با ما</h2>
+    </div>
+
+    <div class="contact-wrapper">
+
+        <div class="contact-info">
+
+            <div class="contact-item">
+                <h3>شماره تماس</h3>
+                <p>۰۲۱-۱۲۳۴۵۶۷۸</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>ایمیل</h3>
+                <p>info@lunabeauty.com</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>آدرس</h3>
+                <p>تهران، خیابان زیبایی، فروشگاه لونا بیوتی</p>
+            </div>
+
+            <div class="contact-item">
+                <h3>ساعات پاسخ‌گویی</h3>
+                <p>شنبه تا پنج‌شنبه، ساعت ۹ تا ۱۸</p>
+            </div>
+
+        </div>
+
+        <form class="contact-form" id="contactForm">
+
+            <div class="form-group">
+                <label for="fullName">نام و نام خانوادگی</label>
+                <input
+                    type="text"
+                    id="fullName"
+                    placeholder="نام خود را وارد کنید"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="email">ایمیل</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="example@email.com"
+                    required
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="message">پیام شما</label>
+                <textarea
+                    id="message"
+                    rows="5"
+                    placeholder="پیام خود را بنویسید"
+                    required
+                ></textarea>
+            </div>
+
+            <button type="submit" class="submit-button">
+                ارسال پیام
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+</main>
+<footer class="main-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-column">
+            <div class="footer-logo">
+                <span>Luna</span> Beauty
+            </div>
+
+            <p>
+                فروشگاه آنلاین محصولات آرایشی و مراقبت پوست
+                با تمرکز بر زیبایی، کیفیت و تجربه خرید بهتر.
+            </p>
+        </div>
+
+        <div class="footer-column">
+            <h3>دسترسی سریع</h3>
+
+            <a href="#home">خانه</a>
+            <a href="#products">محصولات</a>
+            <a href="#about">درباره ما</a>
+            <a href="#contact">تماس با ما</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>خدمات مشتریان</h3>
+
+            <a href="#">راهنمای خرید</a>
+            <a href="#">شرایط ارسال</a>
+            <a href="#">پرسش‌های متداول</a>
+            <a href="#">قوانین فروشگاه</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>شبکه‌های اجتماعی</h3>
+
+            <a href="#">Instagram</a>
+            <a href="#">Telegram</a>
+            <a href="#">WhatsApp</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>
+            تمامی حقوق این سایت متعلق به Luna Beauty است.
+        </p>
+    </div>
+
+</footer>
+<div class="cart-modal" id="cartModal">
+
+    <div class="cart-modal-content">
+
+        <div class="cart-modal-header">
+            <h2>سبد خرید شما</h2>
+
+            <button
+                type="button"
+                class="close-cart"
+                id="closeCart"
+                aria-label="بستن سبد خرید"
+            >
+                ×
+            </button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+
+            <p class="empty-cart-message" id="emptyCartMessage">
+                سبد خرید شما خالی است.
+            </p>
+
+        </div>
+
+        <div class="cart-summary">
+            <span>مجموع سفارش:</span>
+
+            <strong id="cartTotal">
+                ۰ تومان
+            </strong>
+        </div>
+<button
+    type="button"
+    class="clear-cart-button"
+    id="clearCartButton"
+>
+    خالی‌کردن کل سبد
+</button>
+        <button
+    type="button"
+    class="checkout-button"
+    id="checkoutButton"
+>
+    ادامه فرایند خرید
+</button>
+
+    </div>
+
+</div>
+<div class="checkout-modal" id="checkoutModal">
+
+    <div class="checkout-modal-content">
+
+        <div class="checkout-modal-header">
+            <h2>تکمیل اطلاعات سفارش</h2>
+
+            <button
+                type="button"
+                class="close-checkout"
+                id="closeCheckout"
+                aria-label="بستن فرم سفارش"
+            >
+                ×
+            </button>
+        </div>
+
+        <form class="checkout-form" id="checkoutForm">
+
+            <div class="checkout-row">
+
+                <div class="form-group">
+                    <label for="customerName">
+                        نام و نام خانوادگی
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customerName"
+                        placeholder="نام کامل خود را وارد کنید"
+                        required
+                    >
+                    <small class="form-error" id="customerNameError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="customerPhone">
+                        شماره تماس
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="customerPhone"
+                        placeholder="مثلاً 09123456789"
+                        required
+                    >
+                    <small class="form-error" id="customerPhoneError"></small>
+                </div>
+
+            </div>
+
+            <div class="checkout-row">
+
+                <div class="form-group">
+                    <label for="customerCity">
+                        شهر
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customerCity"
+                        placeholder="نام شهر"
+                        required
+                    >
+                    <small class="form-error" id="customerCityError"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="postalCode">
+                        کد پستی
+                    </label>
+
+                    <input
+                        type="text"
+                        id="postalCode"
+                        placeholder="کد پستی ۱۰ رقمی"
+                        required
+                    >
+                    <small class="form-error" id="postalCodeError"></small>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="customerAddress">
+                    آدرس کامل
+                </label>
+
+                <textarea
+                    id="customerAddress"
+                    rows="4"
+                    placeholder="آدرس کامل محل تحویل سفارش"
+                    required
+                ></textarea>
+                <small class="form-error" id="customerAddressError"></small>
+            </div>
+
+            <div class="form-group">
+                <label for="shippingMethod">
+                    روش ارسال
+                </label>
+
+                <select id="shippingMethod" required>
+                    <option value="">
+                        روش ارسال را انتخاب کنید
+                    </option>
+
+                    <option value="post">
+                        پست پیشتاز
+                    </option>
+
+                    <option value="courier">
+                        ارسال با پیک
+                    </option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="paymentMethod">
+                    روش پرداخت
+                </label>
+
+                <select id="paymentMethod" required>
+                    <option value="">
+                        روش پرداخت را انتخاب کنید
+                    </option>
+
+                    <option value="online">
+                        پرداخت اینترنتی
+                    </option>
+
+                    <option value="cash">
+                        پرداخت در محل
+                    </option>
+                </select>
+            </div>
+
+           <div class="checkout-order-summary">
+
+    <div class="summary-row">
+        <span>مجموع محصولات:</span>
+
+        <strong id="checkoutSubtotal">
+            ۰ تومان
+        </strong>
+    </div>
+
+    <div class="summary-row">
+        <span>هزینه ارسال:</span>
+
+        <strong id="shippingCost">
+            ۰ تومان
+        </strong>
+    </div>
+
+    <div class="summary-row final-total">
+        <span>مبلغ قابل پرداخت:</span>
+
+        <strong id="checkoutTotal">
+            ۰ تومان
+        </strong>
+    </div>
+
+</div>
+
+            <button
+                type="submit"
+                class="place-order-button"
+            >
+                ثبت نهایی سفارش
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+<!-- درگاه پرداخت آزمایشی -->
+<div class="payment-modal" id="paymentModal">
+
+    <div class="payment-modal-content">
+
+        <div class="payment-modal-header">
+            <div>
+               <h2>درگاه پرداخت</h2>
+              <p>لطفاً اطلاعات پرداخت را وارد کنید.</p>
+            </div>
+
+            <button
+                type="button"
+                class="close-payment"
+                id="closePayment"
+                aria-label="بستن درگاه پرداخت"
+            >
+                ×
+            </button>
+        </div>
+
+        <div class="payment-warning">
+            لطفاً اطلاعات کارت بانکی واقعی وارد نکنید.
+        </div>
+
+        <div class="payment-merchant-info">
+            <div>
+                <span>پذیرنده:</span>
+                <strong>Luna Beauty</strong>
+            </div>
+
+            <div>
+                <span>مبلغ پرداخت:</span>
+                <strong id="paymentAmount">۰ تومان</strong>
+            </div>
+        </div>
+
+        <form class="payment-form" id="paymentForm">
+
+            <div class="form-group">
+                <label for="cardNumber">
+     شماره کارت
+                </label>
+
+                <input
+                    type="text"
+                    id="cardNumber"
+                    inputmode="numeric"
+                    maxlength="16"
+                    placeholder="شماره کارت را وارد کنید"
+                    autocomplete="off"
+                    required
+                >
+
+                <small class="form-error" id="cardNumberError"></small>
+            </div>
+
+            <div class="payment-row">
+
+                <div class="form-group">
+                    <label for="cardCvv2">
+                       CVV2
+                    </label>
+
+                    <input
+                        type="password"
+                        id="cardCvv2"
+                        inputmode="numeric"
+                        maxlength="4"
+                        placeholder="123"
+                        autocomplete="off"
+                        required
+                    >
+
+                    <small class="form-error" id="cardCvv2Error"></small>
+                </div>
+
+                <div class="form-group">
+
+    <label>
+        تاریخ انقضا
+    </label>
+
+    <div class="expiry-selects">
+
+        <select id="cardExpiryMonth" required>
+            <option value="">ماه</option>
+            <option value="01">01</option>
+            <option value="02">02</option>
+            <option value="03">03</option>
+            <option value="04">04</option>
+            <option value="05">05</option>
+            <option value="06">06</option>
+            <option value="07">07</option>
+            <option value="08">08</option>
+            <option value="09">09</option>
+            <option value="10">10</option>
+            <option value="11">11</option>
+            <option value="12">12</option>
+        </select>
+
+        <select id="cardExpiryYear" required>
+            <option value="">سال</option>
+            <option value="06">1406</option>
+            <option value="07">1407</option>
+            <option value="08">1408</option>
+            <option value="09">1409</option>
+            <option value="10">1410</option>
+        </select>
+
+    </div>
+
+    <small class="form-error" id="cardExpiryError"></small>
+
+</div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="cardPassword">
+                    رمز پویا
+                </label>
+
+                <input
+                    type="password"
+                    id="cardPassword"
+                    inputmode="numeric"
+                    maxlength="8"
+                    placeholder="رمز پویا را وارد کنید"
+                    autocomplete="off"
+                    required
+                >
+
+                <small class="form-error" id="cardPasswordError"></small>
+            </div>
+
+            <button
+                type="submit"
+                class="payment-submit-button"
+                id="paymentSubmitButton"
+            >
+                پرداخت
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- فیش و نتیجه سفارش -->
+<div class="receipt-modal" id="receiptModal">
+
+    <div class="receipt-modal-content">
+
+        <div class="payment-success-icon">
+            ✓
+        </div>
+
+        <h2 id="receiptTitle">
+            پرداخت با موفقیت انجام شد
+        </h2>
+
+        <p class="receipt-description" id="receiptDescription">
+            سفارش شما با موفقیت ثبت شد.
+        </p>
+
+        <div class="receipt-box">
+
+            <div class="receipt-row">
+                <span>شماره سفارش:</span>
+                <strong id="receiptOrderNumber">—</strong>
+            </div>
+
+            <div class="receipt-row">
+                <span>کد پیگیری سفارش:</span>
+                <strong id="receiptTrackingCode">—</strong>
+            </div>
+
+            <div class="receipt-row">
+                <span>شماره مرجع پرداخت:</span>
+                <strong id="receiptReferenceNumber">—</strong>
+            </div>
+
+            <div class="receipt-row">
+                <span>مبلغ محصولات:</span>
+                <strong id="receiptSubtotal">۰ تومان</strong>
+            </div>
+
+            <div class="receipt-row">
+                <span>هزینه ارسال:</span>
+                <strong id="receiptShipping">۰ تومان</strong>
+            </div>
+
+            <div class="receipt-row receipt-final-row">
+                <span>مبلغ نهایی:</span>
+                <strong id="receiptFinalTotal">۰ تومان</strong>
+            </div>
+
+            <div class="receipt-row">
+                <span>روش پرداخت:</span>
+                <strong id="receiptPaymentMethod">—</strong>
+            </div>
+
+            <div class="receipt-row">
+                <span>تاریخ ثبت:</span>
+                <strong id="receiptDate">—</strong>
+            </div>
+
+        </div>
+
+        <button
+            type="button"
+            class="receipt-close-button"
+            id="closeReceipt"
+        >
+            بازگشت به فروشگاه
+        </button>
+
+    </div>
+
+</div>
+<div id="toast" class="toast">
+    محصول با موفقیت به سبد خرید اضافه شد.
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
