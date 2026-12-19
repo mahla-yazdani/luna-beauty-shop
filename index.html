@@ -847,6 +847,20 @@
 </div>
 
 <script src="js/script.js"></script>
+<script>
+    document.getElementById("checkoutButton").disabled = true;
+    document.getElementById("checkoutButton").textContent =
+        "خرید در نسخه نمایشی غیرفعال است";
+document.getElementById("checkoutButton").replaceWith(document.getElementById("checkoutButton").cloneNode(true));
+    document.getElementById("checkoutModal").remove();
+    document.getElementById("paymentModal").remove();
 
+    const demoNotice = document.createElement("p");
+    demoNotice.textContent =
+        "این سایت یک نمونه‌کار آموزشی است.";
+
+    document.getElementById("contactForm").replaceWith(demoNotice);
+    document.body.prepend(demoNotice.cloneNode(true));
+</script>
 </body>
 </html>
